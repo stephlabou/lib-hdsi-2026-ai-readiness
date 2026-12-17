@@ -67,7 +67,7 @@ python build_database.py             # builds data/library_content.sqlite
 
 `refresh_data.ps1` is the entire automation piece, and it is deliberately easy to remove later: it touches only `data/` (download, flatten, zip cleanup), never the Drive source, and deleting the script plus `data/` leaves the rest of the skill intact. For hosted deployment, replace this step with whatever snapshot distribution the deployment environment uses - the database build and skill queries do not care how `data/Library Content Sources-YYYYMMDD/` arrived.
 
-**Manual alternative.** Download the folder directly from https://drive.google.com/drive/folders/1J1twiIPc3HPAPSfEEbOSwz3_T31MED2_ into `data/` as a date-stamped folder named `Library Content Sources-YYYYMMDD` (flat, with the export subfolders `A_Z_Databases/`, `DAMS metadata/`, and `LibGuides/` at its top level), then run `python build_database.py`.
+**Manual alternative.** Download the Library Content Sources folder from the shared Google Drive into `data/` as a date-stamped folder named `Library Content Sources-YYYYMMDD` (flat, with the export subfolders `A_Z_Databases/`, `DAMS metadata/`, and `LibGuides/` at its top level), then run `python build_database.py`.
 
 ## Iteration log
 
